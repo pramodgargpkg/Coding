@@ -11,9 +11,4 @@ public class PalindromeNumber {
         stringBuilder.reverse();
         return s.equals(stringBuilder.toString());
     }
-
-    public boolean isPalindrome2(int x){
-        int reverseNum=0;
-
-    }
 }
