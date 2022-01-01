@@ -1,10 +1,8 @@
 //problem - https://leetcode.com/problems/add-two-numbers/
-//submission - https://leetcode.com/submissions/detail/476691009/
+//submission - https://leetcode.com/submissions/detail/610750239/
 package leetcode;
 
-
 public class AddTwoNumbers {
-
     public ListNode solution(ListNode l1, ListNode l2) {
         ListNode sol = new ListNode();
         ListNode ans = sol;
@@ -31,6 +29,4 @@ public class AddTwoNumbers {
         }
         return ans.next;
     }
-
-
 }
