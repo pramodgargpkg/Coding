@@ -1,5 +1,5 @@
 //problem - https://leetcode.com/problems/longest-substring-without-repeating-characters/
-//submission - https://leetcode.com/submissions/detail/478194848/
+//submission - https://leetcode.com/submissions/detail/610764781/
 package leetcode;
 
 import java.util.LinkedList;
