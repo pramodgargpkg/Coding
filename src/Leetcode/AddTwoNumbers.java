@@ -1,6 +1,6 @@
 //problem - https://leetcode.com/problems/add-two-numbers/
 //submission - https://leetcode.com/submissions/detail/610750239/
-package leetcode;
+package Leetcode;
 
 public class AddTwoNumbers {
     public ListNode solution(ListNode l1, ListNode l2) {

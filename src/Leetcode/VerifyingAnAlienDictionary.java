@@ -1,6 +1,6 @@
 //problem - https://leetcode.com/explore/challenge/card/april-leetcoding-challenge-2021/594/week-2-april-8th-april-14th/3702/
 //submission - https://leetcode.com/submissions/detail/478454930/?from=explore&item_id=3702
-package leetcode;
+package Leetcode;
 
 import java.util.Arrays;
 import java.util.Comparator;

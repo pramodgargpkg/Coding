@@ -1,6 +1,6 @@
 //problem - https://leetcode.com/problems/largest-number-at-least-twice-of-others/
 //submission - https://leetcode.com/submissions/detail/478197985/
-package leetcode;
+package Leetcode;
 
 public class DominateIndex {
     public int solution(int[] nums){

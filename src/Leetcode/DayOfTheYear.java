@@ -1,6 +1,6 @@
 //problem - https://leetcode.com/problems/day-of-the-year/
 //submission - https://leetcode.com/submissions/detail/478539756/
-package leetcode;
+package Leetcode;
 
 import java.util.HashMap;
 import java.util.Map;

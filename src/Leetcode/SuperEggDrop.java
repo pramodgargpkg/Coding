@@ -1,4 +1,4 @@
-package leetcode;
+package Leetcode;
 
 public class SuperEggDrop {
     public int solution(int k, int n) {

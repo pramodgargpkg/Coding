@@ -1,6 +1,6 @@
 //problem - https://leetcode.com/problems/two-sum/
 //solution - https://leetcode.com/submissions/detail/610728267/
-package leetcode;
+package Leetcode;
 
 import java.util.HashMap;
 import java.util.Map;

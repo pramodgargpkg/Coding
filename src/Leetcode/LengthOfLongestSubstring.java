@@ -1,6 +1,6 @@
 //problem - https://leetcode.com/problems/longest-substring-without-repeating-characters/
 //submission - https://leetcode.com/submissions/detail/610764781/
-package leetcode;
+package Leetcode;
 
 import java.util.Arrays;
 import java.util.HashMap;

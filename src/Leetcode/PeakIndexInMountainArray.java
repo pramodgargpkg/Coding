@@ -1,6 +1,6 @@
 //problem - https://leetcode.com/problems/peak-index-in-a-mountain-array/
 //O(n) Submission - https://leetcode.com/submissions/detail/478416670/
-package leetcode;
+package Leetcode;
 
 public class PeakIndexInMountainArray {
     public int solution(int arr[]){

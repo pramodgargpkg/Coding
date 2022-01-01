@@ -1,6 +1,6 @@
 //problem - https://leetcode.com/explore/featured/card/april-leetcoding-challenge-2021/594/week-2-april-8th-april-14th/3701/
 //submission - https://leetcode.com/submissions/detail/478082382/?from=explore&item_id=3701
-package leetcode;
+package Leetcode;
 
 import java.util.ArrayList;
 import java.util.HashMap;
