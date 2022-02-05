@@ -32,7 +32,7 @@ public class PartitionLabels {
         }
 
         int j = 0, i = 0;
-        while (j < s.length() && i<s.length()) {
+        while (j < s.length() && i < s.length()) {
             j = charOccurance.get(s.charAt(i)).lastOccurance;
             int start = i;
             while (i < j) {
@@ -50,5 +50,24 @@ public class PartitionLabels {
 
         return ans;
 
+    }
+
+    //submission2 - https://leetcode.com/submissions/detail/635027598/
+    public List<Integer> partitionLabels2(String s) {
+        Map<Character, Integer> charLastPosition = new HashMap<>();
+        ArrayList<Integer> lengthOfPartitions = new ArrayList<>();
+        for (int i = 0; i < s.length(); i++) {
+            charLastPosition.put(s.charAt(i), i);
+        }
+        int end = 0, start = 0;
+        for (int i = 0; i < s.length(); i++) {
+            end = Math.max(end, charLastPosition.get(s.charAt(i)));
+            if (end == i) {
+                lengthOfPartitions.add(end - start + 1);
+                start = i + 1;
+                end = i + 1;
+            }
+        }
+        return lengthOfPartitions;
     }
 }
