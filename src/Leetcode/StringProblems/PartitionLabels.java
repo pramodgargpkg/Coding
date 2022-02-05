@@ -70,4 +70,23 @@ public class PartitionLabels {
         }
         return lengthOfPartitions;
     }
+
+    //submisson3 - https://leetcode.com/submissions/detail/635030634/
+    public List<Integer> partitionLabels3(String s) {
+        int[] charLastPosition = new int[26];
+        ArrayList<Integer> lengthOfPartitions = new ArrayList<>();
+        for (int i = 0; i < s.length(); i++) {
+            charLastPosition[s.charAt(i) - 'a'] = i;
+        }
+        int end = 0, start = 0;
+        for (int i = 0; i < s.length(); i++) {
+            end = Math.max(end, charLastPosition[s.charAt(i) - 'a']);
+            if (end == i) {
+                lengthOfPartitions.add(end - start + 1);
+                start = i + 1;
+                end = i + 1;
+            }
+        }
+        return lengthOfPartitions;
+    }
 }
