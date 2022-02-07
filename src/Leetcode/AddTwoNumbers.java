@@ -2,6 +2,8 @@
 //submission - https://leetcode.com/submissions/detail/610750239/
 package Leetcode;
 
+import Leetcode.LinkedListProblems.ListNode;
+
 public class AddTwoNumbers {
     public ListNode solution(ListNode l1, ListNode l2) {
         ListNode sol = new ListNode();
