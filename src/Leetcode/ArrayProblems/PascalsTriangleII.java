@@ -24,4 +24,27 @@ public class PascalsTriangleII {
         return curr;
     }
 
+    public List<List<Integer>> generate(int numRows) {
+        List<Integer> prev = new ArrayList<>();
+        List<Integer> curr = new ArrayList<>();
+        List<List<Integer>> ans = new ArrayList<>();
+        curr.add(1);
+        prev.addAll(curr);
+        ans.add(new ArrayList<>(curr));
+        for (int i = 1; i <= numRows; i++) {
+            curr.clear();
+            curr.add(1);
+            for (int j = 0; j < prev.size() - 1; j++) {
+                curr.add(prev.get(j) + prev.get(j + 1));
+            }
+            curr.add(1);
+            ans.add(new ArrayList<>(curr));
+            prev.clear();
+            prev.addAll(curr);
+        }
+        return ans;
+
+
+    }
+
 }
