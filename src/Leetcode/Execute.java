@@ -1,7 +1,10 @@
 package Leetcode;
 
-import Leetcode.Interview.SmallestNonNegativeNumber;
 import Leetcode.LinkedListProblems.ListNode;
+import Leetcode.Nuture.GetTheGroup;
+
+import java.util.Arrays;
+import java.util.List;
 
 public class Execute {
     public static void main(String[] args) {
@@ -71,7 +74,12 @@ public class Execute {
 //        int arr[][] = new int[][]{{0,2},{4,6},{8,10},{1,9},{1,5},{5,9}};
 
 //        System.out.println(new ConstructTargetArrayWithMultipleSums().isPossible(q));
-        System.out.println(new SmallestNonNegativeNumber().solution(19));
+        int n =3;
+        List<String>query = Arrays.asList("Friend","Total");
+        List<Integer> friend1 = Arrays.asList(1,2);
+        List<Integer> friend2 = Arrays.asList(2,3);
+        System.out.println(GetTheGroup.getTheGroups(n,query,friend1,friend2));
+//        System.out.println(new SmallestNonNegativeNumber().solution(19));
     }
 
 

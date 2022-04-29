@@ -12,8 +12,9 @@ import java.util.Queue;
 
 public class JumpGameIV {
     public int minJumps(int[] arr) {
-
-        //create graph
+        if (arr.length == 1) {
+            return 0;
+        }
         Map<Integer, List<Integer>> valueToIndex = new HashMap<>();
         for (int i = 0; i < arr.length; i++) {
             if (!valueToIndex.containsKey(arr[i])) {
@@ -22,8 +23,6 @@ public class JumpGameIV {
             valueToIndex.get(arr[i]).add(i);
         }
         boolean[] visited = new boolean[arr.length];
-        int[] minDistance = new int[arr.length];
-        minDistance[0] = 0;
         visited[0] = true;
         Queue<Integer> q = new LinkedList<>();
         q.add(1);
@@ -34,12 +33,11 @@ public class JumpGameIV {
             int s = q.size();
             for (int i = 0; i < s; i++) {
                 int temp = q.poll();
-                if (temp < 0 || temp >= arr.length) {
+                if (temp >= arr.length) {
                     continue;
                 }
                 if (!visited[temp]) {
                     visited[temp] = true;
-                    minDistance[temp] = d;
                     q.add(temp + 1);
                     q.add(temp - 1);
                 }
@@ -47,15 +45,12 @@ public class JumpGameIV {
                     q.addAll(valueToIndex.get(arr[temp]));
                     valueToIndex.remove(arr[temp]);
                 }
-
             }
 
             if (visited[arr.length - 1]) {
-                return minDistance[arr.length - 1];
+                return d;
             }
         }
         return -1;
-
-
     }
 }
