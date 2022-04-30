@@ -6,10 +6,7 @@ public class RateLimitService {
     public static void main(String[] args) {
         RateLimitService rateLimitService = new RateLimitService();
         RollingWindowRateLimiterWindow rollingWindowRateLimiterWindow = new RollingWindowRateLimiterWindow(5, new TimeWindow(2, TimeUnit.MILLISECONDS));
-        int n=2;
-        for (int i=0;i<n;i++){
-            Thread object = new Thread(new RollingWindowTest(rollingWindowRateLimiterWindow,"user"+i));
-            object.run();
-        }
+        new RollingWindowTest(rollingWindowRateLimiterWindow,"user1").run();
+        new RollingWindowTest(rollingWindowRateLimiterWindow,"user2").run();
     }
 }

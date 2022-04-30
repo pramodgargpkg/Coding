@@ -17,6 +17,19 @@ public class ClassifyEdges {
         }
 
         @Override
+        public int hashCode() {
+            return super.hashCode();
+        }
+
+        @Override
+        public String toString() {
+            return "Pair{" +
+                    "first=" + first +
+                    ", second=" + second +
+                    '}';
+        }
+
+        @Override
         public int compareTo(Pair o) {
             return 0;
         }

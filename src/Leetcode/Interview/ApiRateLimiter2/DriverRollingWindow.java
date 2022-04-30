@@ -19,45 +19,49 @@ public class DriverRollingWindow {
 
     private class WorkRollingWindow {
         private void doWork(String eid) {
-            if (rollingWindowRateLimiterWindow.check(eid)) {
-                try {
-                    int workId = random.nextInt(100);
-                    System.out.println("User eid-" + eid + "working on " + workId);
-                    Thread.sleep(5000);
-                    System.out.println("User eid -" + eid + "work " + workId + " completed");
-                } catch (Exception e) {
-                    e.printStackTrace();
+            for(int i=0;i<10;i++){
+                if (rollingWindowRateLimiterWindow.check(eid)) {
+                    try {
+                        String workId = "work"+ "eid" + i ;
+                        System.out.println("User eid-" + eid + "working on " + workId);
+//                        Thread.sleep(5000);
+                        System.out.println("User eid -" + eid + "work " + workId + " completed");
+                    } catch (Exception e) {
+                        e.printStackTrace();
+                    }
+                } else {
+                    System.out.println("Not allowed/Rate limited");
                 }
-            } else {
-                System.out.println("Not allowed/Rate limited");
             }
+
 
         }
     }
 
     public static void main(String[] args) {
         DriverRollingWindow driverRollingWindow = new DriverRollingWindow();
-        driverRollingWindow.test("user1");
+        driverRollingWindow.test("user");
     }
 
     private void test(String user) {
-        ExecutorService executorService = Executors.newFixedThreadPool(10);
+        ExecutorService executorService = Executors.newFixedThreadPool(2);
 
-        for (int i = 0; i < 10; i++) {
+        for (int i = 0; i < 2; i++) {
             executorService.submit(new Runnable() {
+                int userid = random.nextInt(10);
                 @Override
                 public void run() {
                     WorkRollingWindow workRollingWindow = new WorkRollingWindow();
-                    workRollingWindow.doWork(user);
+                    workRollingWindow.doWork(user +userid);
                 }
             });
         }
 
-//        try {
-//            Thread.sleep(1000);
-//        } catch (Exception e) {
-//            e.printStackTrace();
-//        }
+        try {
+            Thread.sleep(1000);
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
     }
 
 }
